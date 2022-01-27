@@ -1,13 +1,14 @@
-# Github flow
+# Git flow
 
-이미 여러 번 사용해 보신 방법이겠지만 기록을 위해 정리합니다.
+![image](https://user-images.githubusercontent.com/28294925/151309584-00f533b6-dbbe-42f2-bdd2-f3004f54aea4.png)
+
 [여기](https://subicura.com/git/guide/github-flow.html#github-flow-%E1%84%87%E1%85%A1%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8) 를 참고했습니다.
 
 ## 핵심 규칙
 
-1. main 브랜치에는 오류 없이 정상적으로 동작하는(하얀 화면이 나오지 않는) 코드만 머지하도록 한다. 
-2. 기능 추가 & 리팩토링을 원할 때에는 main에서 브랜치를 생성한 뒤, 브랜치에 원하는 변경사항을 만든 후 pull request를 보낸다.
-3. pull request를 보낸 후에는 x인 이상의 리뷰를 받은 뒤 머지한다. 
+1. 기능 추가 & 리팩토링을 원할 때에는 develop에서 feature 브랜치를 생성한 뒤, 브랜치에 원하는 변경사항을 만든 후 pull request를 보낸다.
+2. pull request를 보낸 후에는 x인 이상의 리뷰를 받은 뒤 develop에 머지한다.
+3. 모든 수정이 끝난 후, main 브랜치에는 오류 없이 정상적으로 동작하는(하얀 화면이 나오지 않는) develop 브랜치를 머지하도록 한다.
 
 
 ## 브랜치 생성 후 머지까지 과정
