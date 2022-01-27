@@ -24,9 +24,9 @@ repo 좌측 상단의 **main** 버튼을 눌러, 원하는 브랜치 이름을 �
 <br>
 
 ```warn
-브랜치 이름은 만들고자 하는 변경점을 간략히 표현하는 식으로 작성합니다.
+브랜치 이름은 feature/(만들고자 하는 변경점) 형식으로 작성합니다.
 
-Good👍: add-slider-component, refactor-util-functions
+Good👍: feature/add-slider-component, feature/refactor-util-functions
 
 Bad👎: branch1, anfdiv, someBranch
 ```
